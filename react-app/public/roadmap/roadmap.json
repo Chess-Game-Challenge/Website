@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Experimental Version",
+    "text": "",
+    "date": "2026-12-19",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "status": "Done",
+    "image": "item-1.webp",
+    "url": "https://github.com/Chess-Game-Challenge/OpenBeta/issues/1"
+  },
+  {
+    "title": "Beta Version",
+    "text": "Testing 3d Printing, PCB Design, and adding new features",
+    "date": "2026-12-19",
+    "start": "2026-01-01",
+    "end": "2026-12-16",
+    "status": "Done",
+    "image": "item-2.webp",
+    "url": "https://github.com/Chess-Game-Challenge/OpenBeta/issues/2"
+  }
+]
